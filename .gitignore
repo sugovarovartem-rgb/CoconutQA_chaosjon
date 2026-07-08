@@ -1,0 +1,15 @@
+.venv/
+do_not_push_me.py
+__pycache__/
+*.pyc
+.DS_Store
+EOF
+.idea/
+.vscode/
+/venv/
+*.db
+*.xlsx
+*.log
+*.csv
+.token
+.env
